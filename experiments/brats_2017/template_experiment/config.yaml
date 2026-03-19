@@ -65,7 +65,7 @@ clip_gradients:
 
 # training hyperparameters
 training_parameters:
-  seed: 42
+  seed: 40
   num_epochs: 800
   cutoff_epoch: 400
   load_optimizer: False
